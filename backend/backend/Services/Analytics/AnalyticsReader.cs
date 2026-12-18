@@ -14,7 +14,15 @@ public class AnalyticsReader
 
     private static readonly HashSet<string> Intervals = ["hour", "day", "week", "month", "year"];
 
-    private static readonly string[] Weekdays = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+    private static readonly string[] Weekdays = [
+        "Mon", 
+        "Tue", 
+        "Wed", 
+        "Thu", 
+        "Fri", 
+        "Sat", 
+        "Sun"
+    ];
 
     public static readonly HashSet<string> BreakdownKeys =
     [
